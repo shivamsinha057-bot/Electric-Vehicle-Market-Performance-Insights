@@ -52,4 +52,4 @@ Washington State Open Data Portal – Electric Vehicle Population Data
 <img width="766" height="437" alt="image" src="https://github.com/user-attachments/assets/6a1ef098-afd5-4d2d-8638-45d72af5dc25" />
 
 ## Author
-Rohini R
+SHIVAM SINHA
