@@ -48,8 +48,5 @@ Users can filter the dashboard by car manufacturer to analyze EV trends for spec
 ## Dataset Source
 Washington State Open Data Portal – Electric Vehicle Population Data
 
-## Dashboard Preview
-<img width="766" height="437" alt="image" src="https://github.com/user-attachments/assets/6a1ef098-afd5-4d2d-8638-45d72af5dc25" />
-
 ## Author
 SHIVAM SINHA
