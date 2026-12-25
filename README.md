@@ -6,7 +6,7 @@ This project presents an interactive Tableau dashboard that analyzes Electric Ve
 The purpose of this project is to explore how EV adoption is evolving and identify the key manufacturers and regions contributing to the growth of electric mobility.
 
 ## Live Dashboard
-https://public.tableau.com/app/profile/rohini.r2685/viz/WashingtonEVDashboard_17726447685070/Dashboard1
+https://public.tableau.com/app/profile/shivam.sinha5789/viz/WashingtonEVDashboard_17981913142250/Dashboard1?publish=yes
 
 ## Dashboard Features
 ## 1. EV Type Distribution
